@@ -15,4 +15,11 @@
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
 | body         | text      | not null              |
-| commenter_id | integer   | not null              |
+| author_id    | integer   | not null, foreign key |
+
+### `Like`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| user_id     | integer   | not null, indexed, foreign key |
+| comment_id  | integer   | not null ,indexed, foreign key |

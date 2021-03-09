@@ -5,5 +5,11 @@ OurSpace, a clone of Facebook, is a social media application where you can make 
 
 ## 1. Hosting on Heroku(03/25/21)
 ## 2. Account creation, login, and guest users(03/27/21)
+* Users can sign up, sign in, log out
+* Users can use a guest login to temporarily use the site
+* Users can't use certian features without logging in (posting, friending, messaging, liking)
 ## 3. Profiles
 * Users have a public page of all thier posts
+## 4. comments/ posting on eachother's walls
+* Signed in Users can comment on eachother's posts
+* Signed in Users can post on eachother's walls

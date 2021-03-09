@@ -14,7 +14,6 @@
 
 * has_many posts
 * has_many likes
-* has_many posts
 * has_many friends
 * has_one wall
 

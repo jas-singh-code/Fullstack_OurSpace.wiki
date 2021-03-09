@@ -10,8 +10,11 @@ OurSpace, a clone of Facebook, is a social media application where you can make 
 * Users can't use certian features without logging in (posting, friending, messaging, liking)
 ## 3. Profiles
 * Users have a public page of all thier posts
-## 4. comments/ posting on eachother's walls
+## 4. Friending
+* Users can send friend requests to other users
+* Users can accept, hide, or reject friend requests
+## 5. comments/ posting on eachother's walls
 * Signed in Users can comment on eachother's posts
 * Signed in Users can post on eachother's walls
-## 5. News Feed
+## 6. News Feed
 * Users have a News Feed on thier page of the current news

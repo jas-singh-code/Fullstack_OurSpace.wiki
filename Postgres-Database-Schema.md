@@ -10,6 +10,12 @@
 | created_at      | datetime  | not null                   |
 | updated_at      | datetime  | not null                   |
 
+* has_many posts
+* has_many likes
+* has_many posts
+* has_many friends
+* has_one wall
+
 ### `Posts`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -36,3 +42,12 @@
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | comment_id  | integer   | not null ,indexed, foreign key |
+
+## `Friend`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| owner_id     | integer   | not null, indexed, foreign key |
+| friend_id    | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |

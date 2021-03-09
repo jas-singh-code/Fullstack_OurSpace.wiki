@@ -29,6 +29,10 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
+* belongs_to user
+* has_many likes
+* has_many comments
+
 ### `Comments`
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
@@ -36,18 +40,25 @@
 | body         | text      | not null              |
 | author_id    | integer   | not null, foreign key |
 
+* belongs_to user
+* has_many likes
+
 ### `Likes`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
+| owner_id    | integer   | not null, indexed, foreign key |
 | comment_id  | integer   | not null ,indexed, foreign key |
+
+* belongs_to user
+
 
 ## `Friend`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| owner_id     | integer   | not null, indexed, foreign key |
-| friend_id    | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
+
+* belongs_to user

@@ -23,10 +23,9 @@
 | id           | integer   | not null, primary key          |
 | title        | string    | not null                       |
 | message      | text      | not null                       |
-| wall_id      | integer   | not null, indexed, foreign key |
 | poster_id    | integer   | not null, indexed, foreign key |
 | liker_id     | integer   | not null, indexed, foreign key |
-| commenter_id | integer   | not null, indexed, foreign key |
+| comment_id   | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 

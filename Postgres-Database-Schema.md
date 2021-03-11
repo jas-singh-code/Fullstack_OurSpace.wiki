@@ -53,7 +53,7 @@
 * belongs_to user
 
 
-### `Friendships`
+### `Friends`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |

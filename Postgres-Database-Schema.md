@@ -9,6 +9,7 @@
 | email           | string    | not null, indexed, unique  |
 | password_digest | string    | not null                   |
 | session_token   | string    | not null, indexed, unique  |
+| friends         | array     | not null                   |
 | created_at      | datetime  | not null                   |
 | updated_at      | datetime  | not null                   |
 
@@ -37,6 +38,9 @@
 | id           | integer   | not null, primary key |
 | body         | text      | not null              |
 | author_id    | integer   | not null, foreign key |
+| likes        | array     | not null              |
+| created_at   | datetime  | not null              |
+| updated_at   | datetime  | not null              |
 
 * belongs_to user
 * has_many likes
@@ -47,6 +51,8 @@
 | id          | integer   | not null, primary key          |
 | liker_id    | integer   | not null, indexed, foreign key |
 | comment_id  | integer   | not null ,indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 * belongs_to user
 

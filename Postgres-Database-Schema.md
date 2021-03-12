@@ -45,7 +45,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| owner_id    | integer   | not null, indexed, foreign key |
+| liker_id    | integer   | not null, indexed, foreign key |
 | comment_id  | integer   | not null ,indexed, foreign key |
 
 * belongs_to user

@@ -6,10 +6,10 @@
 | lastname        | string    | not null, indexed, unique  |
 | firstname       | string    | not null, indexed, unique  |
 | username        | string    | not null, indexed, unique  |
+| friends         | array     | not null                   |
 | email           | string    | not null, indexed, unique  |
 | password_digest | string    | not null                   |
 | session_token   | string    | not null, indexed, unique  |
-| friends         | array     | not null                   |
 | created_at      | datetime  | not null                   |
 | updated_at      | datetime  | not null                   |
 

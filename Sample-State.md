@@ -81,7 +81,7 @@
   },
   errors: {
     login: ["Incorrect username and/or password"],
-    chirpForm: ["Chirp body cannot be blank"],
+    postForm: ["Post title cannot be blank"],
   },
   session: { currentUserId: 41 }
 }

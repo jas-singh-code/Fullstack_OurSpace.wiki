@@ -11,7 +11,7 @@
 
 ### `users`
 
-* `Get api/users`  - returns the user information of displayed chirps and for the User Search feature
+* `Get api/users`  - returns the user's posts
 * `POST api/users` - post on the users wall
 
 ### `session`

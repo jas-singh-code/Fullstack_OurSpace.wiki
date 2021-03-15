@@ -2,7 +2,7 @@
    * `SessionFrom`
 * `/login`
    * `SessionFrom`
-* `/wall`
+* `/newsfeed`
    * `PostIndex`
       * `PostIndexItem`
 * `/users/:userId`

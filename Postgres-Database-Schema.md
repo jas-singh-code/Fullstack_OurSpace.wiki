@@ -51,10 +51,12 @@
 | id          | integer   | not null, primary key          |
 | liker_id    | integer   | not null, indexed, foreign key |
 | comment_id  | integer   | not null ,indexed, foreign key |
+| post_id     | integer   | not null, indexed, foreign key | 
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * belongs_to user
+* belongs to comment
 
 
 ### `Friends`

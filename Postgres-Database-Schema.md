@@ -38,14 +38,17 @@
 | id           | integer   | not null, primary key |
 | body         | text      | not null              |
 | author_id    | integer   | not null, foreign key |
+| post_id      | integer   | not null, foreign key |
 | likes        | array     | not null              |
 | created_at   | datetime  | not null              |
 | updated_at   | datetime  | not null              |
 
 * belongs_to user
+* belongs_to post
+* (optional) has_many comments via comment_id
 * has_many likes
 
-### `Likes`
+### `Likes `
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -55,8 +58,10 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+* polymorphic assoication
 * belongs_to user
-* belongs to comment
+* belongs_to post
+* belongs_to comment
 
 
 ### `Friends`

@@ -63,7 +63,9 @@
 | id           | integer   | not null, primary key          |
 | sender_id    | integer   | not null, indexed, foreign key |
 | receiver_id  | integer   | not null, indexed, foreign key |
+| pending      | boolean   | not null, presence             | 
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
+* polymorphic assoication
 * belongs_to user

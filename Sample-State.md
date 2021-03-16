@@ -75,14 +75,14 @@
         likeable_type: 'Comment'
       },
     },
-   friends: {
-      1: {
-        id: 1,
-        sender_id: 7,
-        receiver_id: 13
-      },
-    }
-  },
+    friends: {
+       1: {
+         id: 1,
+         sender_id: 7,
+         receiver_id: 13
+       },
+     },
+   },
   ui: {
     loading: true/false,
   },

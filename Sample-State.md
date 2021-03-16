@@ -1,5 +1,5 @@
 
-   {
+      {
   
     entities: {
 
@@ -83,12 +83,12 @@
        },
      },
    },
-  ui: {
-    loading: true/false,
-  },
-  errors: {
-    login: ["Incorrect username and/or password"],
-    postForm: ["Post title cannot be blank"],
-  },
-  session: { currentUserId: 41 }
-}
+    ui: {
+      loading: true/false,
+    },
+    errors: {
+      login: ["Incorrect username and/or password"],
+      postForm: ["Post title cannot be blank"],
+    },
+     session: { currentUserId: 41 }
+    }

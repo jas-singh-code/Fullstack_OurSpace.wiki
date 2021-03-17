@@ -16,7 +16,6 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| title        | string    | not null                       |
 | message      | text      | not null                       |
 | poster_id    | integer   | not null, indexed, foreign key |
 | wall_id      | integer   | not null, indexed, foreign key |

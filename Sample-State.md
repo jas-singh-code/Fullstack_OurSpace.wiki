@@ -1,5 +1,5 @@
 
-      {
+      ```.js {
   
     entities: {
 
@@ -8,15 +8,13 @@
         id: 7,
         lastname: "Wangdu",
         firstname: "Phunsuk",
-        email: "WangruP@gmail.com",
-        friends: [AngeliqueS@gmail.com, Jsingh09@aol.com]       
+        email: "WangruP@gmail.com"
       },
       13: {
         id: 13,
         lastname: "Sugrim",
         username: "Angelique",
-        email: "AngeliqueS@gmail.com",
-        friends: [Jsingh07@aol.com]
+        email: "AngeliqueS@gmail.com"
       }
     },
     posts: {
@@ -26,7 +24,6 @@
         message: 'what a lovely day to be on the interweb!',
         poster_id: 3,
         image_url: 'https://picsum.photos/200/300',
-        video_url: 'https://random-ize.com/random-youtube/'
         },
       2:{
         id: 2,
@@ -34,7 +31,6 @@
         message: 'why are there only old people on this app! Also, im secretly in love with user 3!',
         poster_id: 1,
         image_url: 'https://picsum.photos/id/237/200/300',
-        video_url:'https://random-ize.com/random-youtube/' 
         },
       3:{
         id: 3,
@@ -42,7 +38,6 @@
         message: 'asking for a friend, but whats worse to eat whole? ripe lemon or rotten apple?',
         poster_id: 5,
         image_url: 'https://picsum.photos/seed/picsum/200/300',
-        video_url: 'https://random-ize.com/random-youtube/'
       },
     },
     comments: {
@@ -67,7 +62,6 @@
         id: 1,
         likeable_id: 3,
         likeable_type: 'Post'
-        post_id: 3
       },
       2: {
         id: 2,
@@ -91,4 +85,4 @@
       postForm: ["Post title cannot be blank"],
     },
      session: { currentUserId: 41 }
-    }
+    }```

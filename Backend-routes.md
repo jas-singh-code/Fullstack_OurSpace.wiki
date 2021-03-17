@@ -12,7 +12,7 @@
 ### `users`
 
 * `Get api/users`  - returns the user's posts
-* `POST api/users` - post on the users wall
+* `POST api/users` - create a user
 
 ### `session`
 
@@ -21,11 +21,10 @@
 
 ### `posts`
 
-* `GET api/posts` -returns relevent posts using params
-* `GET api/posts/:postId` -returns the specified post
-* `POST api/posts/new` -create a new post
-* `PATCH api/posts/:postId` -edits the specified post
-* `DELETE api/posts/:postId` -deletes the specified post
+* `GET /api/posts` -returns relevent posts using params
+* `POST /api/posts` -create a new post
+* `PATCH /api/posts/:Id` -edits the specified post
+* `DELETE /api/posts/:Id` -deletes the specified post
 
 ### `likes` 
 

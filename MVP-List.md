@@ -19,4 +19,6 @@ OurSpace, a clone of Facebook, is a social media application where you can make 
 ## 6. News Feed
 * Signed in Users have a News Feed on thier page of all the post from people they've friended
 * Guests see the post of random people on the site
-## 7. Production ReadMe (04/01/21)
+## 7. Likes
+* Signed in Users can like posts and comments
+## 8. Production ReadMe (04/01/21)

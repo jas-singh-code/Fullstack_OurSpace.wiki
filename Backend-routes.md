@@ -11,7 +11,6 @@
 
 ### `users`
 
-* `Get api/users`  - returns the user's posts
 * `POST api/users` - create a user
 
 ### `session`

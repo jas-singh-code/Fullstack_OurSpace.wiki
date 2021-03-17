@@ -4,9 +4,13 @@
 |-----------------|-----------|----------------------------|
 | id              | integer   | not null, primary key      |
 | lastname        | string    | not null, indexed, unique  |
-| firstname       | string    | not null, indexed, unique  |
+| firstname       | string    | not null                   |
+| age             | integer   | not null                   |
+| gender          | string    | not null                   |
+| location        | string    | not null                   |
+| occupation      | string    | not null                   |
 | email           | string    | not null, indexed, unique  |
-| password_digest | string    | not null                   |
+| password_digest | string    | not null, indexed          |
 | session_token   | string    | not null, indexed, unique  |
 | created_at      | datetime  | not null                   |
 | updated_at      | datetime  | not null                   |

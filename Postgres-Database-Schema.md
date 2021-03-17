@@ -39,14 +39,14 @@
 
 
 ### `Likes `
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| liker_id    | integer   | not null, indexed, foreign key |
-| comment_id  | integer   | not null ,indexed, foreign key |
-| post_id     | integer   | not null, indexed, foreign key | 
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null, primary key          |
+| likeable_id   | integer   | not null, indexed, foreign key |
+| likeable_type | integer   | not null ,indexed, foreign key |
+| liker_id      | integer   | not null, indexed, foreign key | 
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
 
 ### `Friend Requests`

@@ -29,9 +29,15 @@
 ### `likes` 
 
 * `POST api/likes` - like a post or comment
-* `DELETE api/likes` - delete a like from a post or comment
+* `DELETE api/likes/:id` - delete a like from a post or comment
 
-### `friends`
+### `friend_requests`
 
-* `POST api/friends` -request a friend
-* `DELETE api/friends` -unfriend/decline request
+* `POST api/friend_requests` - create a friend request
+* `PATCH api/friend_requests/:id` - accept a friend request
+* `DELETE api/friend_requests/:id` - delete a request
+
+
+### `friendships`
+
+* `DELETE api/friendships/:id` -unfriend a user

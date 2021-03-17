@@ -1,8 +1,6 @@
-
-      ```.js {
-  
-    entities: {
-
+```js{
+{
+  entities: {
     users: {
       7: {
         id: 7,
@@ -23,14 +21,14 @@
         title: 'hello world',
         message: 'what a lovely day to be on the interweb!',
         poster_id: 3,
-        image_url: 'https://picsum.photos/200/300',
+        image_url: 'https://picsum.photos/200/300'
         },
       2:{
         id: 2,
         title: 'why does this app only have old ppl!?',
         message: 'why are there only old people on this app! Also, im secretly in love with user 3!',
         poster_id: 1,
-        image_url: 'https://picsum.photos/id/237/200/300',
+        image_url: 'https://picsum.photos/id/237/200/300'
         },
       3:{
         id: 3,
@@ -69,20 +67,27 @@
         likeable_type: 'Comment'
       },
     },
-    friends: {
-       1: {
-         id: 1,
-         sender_id: 7,
-         receiver_id: 13
+    friendRequests: {
+      1: {
+        id: 1,
+        sender_id: 7,
+        receiver_id: 8
        },
      },
+    friendships: {
+      1: {
+        id: 1,
+        friend1_id: 7,
+        friend2_id: 13
+       },
      },
-    ui: {
-      loading: true/false,
-    },
-    errors: {
-      login: ["Incorrect username and/or password"],
-      postForm: ["Post title cannot be blank"],
-    },
-     session: { currentUserId: 41 }
-    }```
+   },
+  ui: {
+    loading: true/false,
+  },
+  errors: {
+    login: ["Incorrect username and/or password"],
+    postForm: ["Post title cannot be blank"],
+  },
+  session: { currentUserId: 41 }
+}

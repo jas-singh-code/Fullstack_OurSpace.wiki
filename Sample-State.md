@@ -11,28 +11,25 @@
       13: {
         id: 13,
         lastname: "Sugrim",
-        username: "Angelique",
+        firstname: "Angelique",
         email: "AngeliqueS@gmail.com"
       }
     },
     posts: {
       1:{
         id: 1,
-        title: 'hello world',
         message: 'what a lovely day to be on the interweb!',
         poster_id: 3,
         image_url: 'https://picsum.photos/200/300'
         },
       2:{
         id: 2,
-        title: 'why does this app only have old ppl!?',
         message: 'why are there only old people on this app! Also, im secretly in love with user 3!',
         poster_id: 1,
         image_url: 'https://picsum.photos/id/237/200/300'
         },
       3:{
         id: 3,
-        title: 'whats better? a ripe lemon, or a rotten apple?',
         message: 'asking for a friend, but whats worse to eat whole? ripe lemon or rotten apple?',
         poster_id: 5,
         image_url: 'https://picsum.photos/seed/picsum/200/300',
@@ -59,12 +56,14 @@
       1: {
         id: 1,
         likeable_id: 3,
-        likeable_type: 'Post'
+        likeable_type: 'Post',
+        liker_id: 7
       },
       2: {
         id: 2,
         likeable_id: 4,
-        likeable_type: 'Comment'
+        likeable_type: 'Comment',
+        liker_id: 7
       },
     },
     friendRequests: {
@@ -83,7 +82,7 @@
      },
    },
   ui: {
-    loading: true/false,
+    modal: true/false,
   },
   errors: {
     login: ["Incorrect username and/or password"],
